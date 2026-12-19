@@ -1,39 +1,53 @@
-# Dr. [Your Full Name]
+# Dr. Kamélia Boulgamh
 
 ### Independent Researcher | PhD in Financial Engineering
 
-## About Me
+[![ResearchGate](https://img.shields.io/badge/ResearchGate-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Kamelia-Boulgamh)
+[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0008-7604-4575)
+[![Email](https://img.shields.io/badge/Email-0078D4?style=for-the-badge)](mailto:k.boulgamh@hec.dz)
 
-I am an independent researcher specializing in financial engineering, Islamic finance, banking efficiency, and financial risk management.
+## Academic Biography
+
+I am an independent researcher holding a PhD in
+Financial Engineering, with research interests in
+Islamic finance, banking efficiency, financial risk
+management, and economic development.
 
 ## Research Interests
 
 - Islamic Banking and Finance
+- Financial Engineering
 - Financial Risk Management
-- Banking Efficiency and Performance
-- Financial Econometrics
+- Banking Efficiency and Stability
 - Economic Diversification
 - Sustainable Finance
+- Public Finance and Fiscal Sustainability
 
-## Current Research Projects
+## Selected Research Contributions
 
-- Islamic Finance and the Transition Beyond Oil
-- Risk Management Efficiency in Islamic Banks
-- Islamic Banking and Financial Inclusion
-- Financial Modelling and Econometric Analysis
+- Governance and Risk Management Efficiency
+  in Islamic Banks
+- Banking Securitization Practices in Islamic Banks
+- Regulatory Framework for Islamic Sukuk in Algeria
+- Public Debt Sustainability in Algeria
+- Islamic Financing and SME Development
+- Sustainable Economic Development
 
-## Academic Background
+## Proposed Research Project
 
-- PhD in Financial Engineering — 2025
-- Master's Degree in Financial Management
-- University Teaching Experience since 2019
+Islamic Finance and the Transition Beyond Oil:
+Sectoral Capital Allocation, Risk-Sharing and
+Economic Diversification in Resource-Rich
+Muslim Economies.
 
-## Research Profiles
+## Academic Collaboration
 
-- ORCID: [Add your link]
-- Google Scholar: [Add your link]
-- ResearchGate: [Add your link]
+Open to international research collaborations,
+postdoctoral fellowships, interdisciplinary research,
+and scientific publication opportunities.
 
 ## Contact
 
-Email: [Your professional email]
+- Email: k.boulgamh@hec.dz
+- Location: Algeria
+
